@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+private/
+runs/
+*.blend[0-9]*
+*.pmx
+*.vmd
+*.glb
+*.fbx
+*.mp4
+*.wav
+*.mp3
